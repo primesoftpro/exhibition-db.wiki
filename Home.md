@@ -22,7 +22,7 @@
 
 Далее необходимо выполнить скрипт
 
-> bash -e ./install --force -- drop
+> bash -e ./install --force --drop
 
 Параметры:
 
